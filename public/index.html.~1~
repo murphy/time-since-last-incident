@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Days Since Last Ostium Incident</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Ultra&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="board">
+      <header class="board__header">
+        <h1 class="board__title">Days Since Last Ostium Incident</h1>
+      </header>
+
+      <section class="counter" aria-live="polite">
+        <div class="counter__frame">
+          <span id="daysCount" class="counter__value">0</span>
+          <span class="counter__label">days</span>
+        </div>
+      </section>
+
+      <button id="resetButton" class="reset" type="button">
+        Reset to Zero
+      </button>
+
+      <p class="board__note">
+        Pegboard clockwork updates every day at midnight.
+      </p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "time-since-last-incident",
+  "version": "1.0.0",
+  "description": "Public pegboard counter for days since last incident.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "latest",
+    "express": "latest"
+  }
+}
